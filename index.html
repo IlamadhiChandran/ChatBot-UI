@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ChatBot UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <!-- Chat Container -->
+  <div class="w-full max-w-md h-[600px] bg-white rounded-2xl shadow-xl flex flex-col">
+
+    <!-- Header -->
+    <div class="bg-black text-white px-6 py-4 rounded-t-2xl flex items-center justify-between">
+      <h1 class="text-lg font-semibold">ChatBot</h1>
+      <span class="text-xs text-gray-300">Online</span>
+    </div>
+
+    <!-- Messages -->
+    <div class="flex-1 overflow-y-auto px-4 py-6 space-y-4 bg-gray-50">
+
+      <!-- Bot Message -->
+      <div class="flex items-start gap-2">
+        <div class="bg-black text-white text-sm px-4 py-2 rounded-xl rounded-tl-none max-w-[75%]">
+          Hi. How can I help you today?
+        </div>
+      </div>
+
+      <!-- User Message -->
+      <div class="flex justify-end">
+        <div class="bg-blue-600 text-white text-sm px-4 py-2 rounded-xl rounded-tr-none max-w-[75%]">
+          I want to build a chatbot UI
+        </div>
+      </div>
+
+      <!-- Bot Message -->
+      <div class="flex items-start gap-2">
+        <div class="bg-black text-white text-sm px-4 py-2 rounded-xl rounded-tl-none max-w-[75%]">
+          You’re already halfway there !!!
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Input Area -->
+    <div class="border-t px-4 py-3 flex items-center gap-2">
+      <input
+        type="text"
+        placeholder="Type your message..."
+        class="flex-1 px-4 py-2 rounded-xl border focus:outline-none focus:ring-2 focus:ring-black"
+      />
+      <button class="bg-black text-white px-4 py-2 rounded-xl hover:bg-gray-800 transition">
+        Send
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
